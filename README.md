@@ -99,7 +99,7 @@ The ChromaDB index (`chroma_db/`) is not committed; it is rebuilt by the noteboo
 ### Local
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
+git clone https://github.com/ShanmukhRao98/medquad-rag.git
 cd <your-repo>
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
