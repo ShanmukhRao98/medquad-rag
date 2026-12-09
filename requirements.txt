@@ -1,0 +1,16 @@
+chromadb
+sentence-transformers
+groq
+datasets
+rouge-score
+bert-score
+langchain-text-splitters
+gradio
+pandas
+numpy
+torch
+tqdm
+ragas==0.2.15
+langchain-groq
+langchain-huggingface
+langchain-community<0.4.2
